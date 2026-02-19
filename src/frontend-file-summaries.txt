@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication flow, profile setup, and renders the dashboard with theme provider and toast notifications.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including user profiles, farm details, and cattle management (CRUD operations).",
+  "frontend/src/pages/LoginPage.tsx": "Landing page with hero section, feature showcase, and Internet Identity login functionality.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard with tabbed navigation for all farm management modules including cattle, health, diet, checkups, production, and settings.",
+  "frontend/src/components/Header.tsx": "Application header with branding, theme toggle, and user profile dropdown menu.",
+  "frontend/src/components/Footer.tsx": "Footer component with attribution and link to caffeine.ai.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup requiring name input.",
+  "frontend/src/components/DashboardOverview.tsx": "Dashboard overview page displaying farm statistics, cattle metrics, and feature cards with recent activity.",
+  "frontend/src/components/CattleManagement.tsx": "Complete cattle management interface with search (including ear tag search), filtering, add/edit/delete operations, and cattle cards displaying ear tag numbers prominently.",
+  "frontend/src/components/AddCattleDialog.tsx": "Dialog form for adding new cattle with all required fields including the new ear tag number field with uniqueness validation.",
+  "frontend/src/components/EditCattleDialog.tsx": "Dialog form for editing existing cattle details with pre-populated fields including ear tag number with uniqueness validation.",
+  "frontend/src/components/FarmSettings.tsx": "Farm settings page for managing farm information including name, location, owner, crops, and livestock types.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for dairy farm theme with emerald/teal/cyan color palette for both light and dark modes."
+}
